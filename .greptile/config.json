@@ -9,7 +9,8 @@
         ".github/CODEOWNERS",
         "docs/CODEOWNERS",
         "templates/**",
-        "**/*.tf"
+        "**/*.tf",
+        ".github/**"
       ]
     }
   }
